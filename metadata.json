@@ -1,0 +1,6 @@
+{
+  "name": "Alho Pan",
+  "description": "Alho Pan — O sabor que reúne a família. Pães de alho artesanais e massas de pizza pré-assadas de Porto Alegre para o Rio Grande do Sul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

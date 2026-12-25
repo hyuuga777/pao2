@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alho Pan — O sabor que reúne a família</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2698603b3d8d07c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-burgundy': '#641811',
+        'dark-wine': '#3A0808',
+        'rich-red': '#A91F18',
+        'metallic-gold': '#D6A83D',
+        'champagne-gold': '#F1D98B',
+        'warm-cream': '#FFF3D6',
+        'brand-dark': '#1B0C0A',
+        'white': '#FFFFFF',
+        'light-primary': '#641811',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3A0808',
+        'light-on-primary-container': '#F1D98B',
+        'light-secondary': '#A91F18',
+        'light-on-secondary': '#FFFFFF',
+        'light-tertiary': '#795900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFF3D6',
+        'light-on-tertiary-container': '#3A0808',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#231918',
+        'light-surface': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF3D6',
+        'light-surface-container': '#FCEAE7',
+        'light-surface-container-high': '#F7E4E1',
+        'light-on-surface': '#231918',
+        'light-on-surface-variant': '#55423F',
+        'light-outline': '#856E6B',
+        'light-outline-variant': '#DCC0BC',
+        'dark-primary': '#D6A83D',
+        'dark-on-primary': '#261A00',
+        'dark-primary-container': '#641811',
+        'dark-on-primary-container': '#FFF3D6',
+        'dark-secondary': '#A91F18',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-tertiary': '#F1D98B',
+        'dark-on-tertiary': '#3A0808',
+        'dark-background': '#1B0C0A',
+        'dark-on-background': '#FFF3D6',
+        'dark-surface': '#1B0C0A',
+        'dark-surface-container-lowest': '#140C0B',
+        'dark-surface-container-low': '#271513',
+        'dark-surface-container': '#3A0808',
+        'dark-surface-container-high': '#4A120E',
+        'dark-on-surface': '#FFF3D6',
+        'dark-on-surface-variant': '#F1D98B',
+        'dark-outline': '#A48B88',
+        'dark-outline-variant': '#55423F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'script-lg': ['56px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-hover': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased selection:bg-deep-burgundy selection:text-warm-cream">
+
+  <!-- HEADER (Shared Shell) -->
+  <header class="sticky top-0 z-50 bg-brand-dark border-b border-metallic-gold/30">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex md:grid md:grid-cols-3 items-center justify-between gap-4">
+      <nav aria-label="Navegação principal esquerda" class="hidden md:flex items-center gap-8">
+        <a href="../home-desktop/HomeDesktop.html" class="font-label text-label-lg uppercase tracking-wider text-champagne-gold border-b-2 border-metallic-gold pb-1" data-design-text-token="label-lg">Home</a>
+        <a href="../products-desktop/ProductsDesktop.html" class="font-label text-label-lg uppercase tracking-wider text-warm-cream/90 hover:text-champagne-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Produtos</a>
+      </nav>
+
+      <div class="flex justify-start md:justify-center">
+        <a href="../home-desktop/HomeDesktop.html" aria-label="Alho Pan — Página Inicial" class="flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfvKhJmgMEKrfrvXxIp9ak-GWOnBTBsQgN_uNG0cIfvOwyHY52kDVT7-7wtHlQtD6gryuQXLz2-TcmtHLpzlcBpV8JTEMgfunomDP40dHgDU5yfSJWIxTregHsS2YVhvWFlntY0ee3g-euwbOXdB8mA3aMUUCoDIU9BLz5SE0dW5pn056xUG4x-xOGlfABE4mtKkVF25I7EGQg99ek8tSG5N1ptQISRDwFaDdsTUei7JX02y5sIvXxzw" alt="Logo Alho Pan" class="h-12 md:h-14 w-auto object-contain" data-stitch-original-src="3f0282bc05a75332===../../uploads/emblema-vintage-alho-pan-em-dourado-98b7ea.png">
+        </a>
+      </div>
+
+      <div class="flex items-center justify-end gap-4 md:gap-8">
+        <nav aria-label="Navegação principal direita" class="hidden md:flex items-center gap-8">
+          <a href="#sobre" class="font-label text-label-lg uppercase tracking-wider text-warm-cream/90 hover:text-champagne-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sobre</a>
+          <a href="../careers-desktop/CareersDesktop.html" class="font-label text-label-lg uppercase tracking-wider text-warm-cream/90 hover:text-champagne-gold transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Trabalhe Conosco</a>
+        </nav>
+        <div class="flex items-center gap-1.5 border border-metallic-gold/40 rounded-full px-3 py-1" role="group" aria-label="Seletor de idioma">
+          <button type="button" class="font-label text-label-md text-champagne-gold" data-design-text-token="label-md">BR</button>
+          <span class="text-metallic-gold/50 font-label text-label-md">/</span>
+          <button type="button" class="font-label text-label-md text-warm-cream/70 hover:text-champagne-gold transition-colors duration-state-change" data-design-text-token="label-md">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. HERO SECTION -->
+    <section class="relative min-h-[600px] md:min-h-[680px] flex items-center bg-brand-dark overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtioAOzi3cue28xvTdCwaBvm5SyiFZny7WADPcUM-hR7_owlEp3UvwVHtjXk5RchsghoKmkiuyM1ekodax9_GZzHFN1U-cHrrcypNNcjTyuNmTus4gBRQY2bCVw5_ffqf-BwQujsx6MyYM9a5nqJnUPDmzkaNTRT2dEJY6_t3JeHHsCgtDXDV_dOnVGlnZFv8gcUGndwhwhM4JjbT4jLxaBrEi91mgoMFL5Vo1KAtxd673mfmtpMOKVg2K" alt="Pão de alho artesanal Alho Pan assado na brasa com creme dourado" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="9d770eb009d54687===../../images/hero_garlic_bread.jpg">
+      <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-dark-wine/85 to-dark-wine/25"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-16 md:py-20 w-full grid grid-cols-1 md:grid-cols-12 items-center">
+        <div class="md:col-span-7 flex flex-col gap-6">
+          <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Tradição Gaúcha à Mesa</span>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance" data-design-text-token="display-lg">
+            O sabor que
+            <span class="block font-script text-script-lg-mobile md:text-script-lg text-champagne-gold font-normal mt-1" data-design-text-token="script-lg">reúne a família.</span>
+          </h1>
+
+          <p class="font-body text-body-lg text-warm-cream/90 max-w-prose text-pretty" data-design-text-token="body-lg">
+            Pães de alho artesanais de cremosidade irresistível e massas de pizza pré-assadas, preparados com rigor e paixão para transformar cada churrasco e encontro em memória.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary-gold -->
+            <a href="../products-desktop/ProductsDesktop.html" data-component-id="button-primary-gold" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded bg-metallic-gold text-dark-wine hover:bg-champagne-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-cream transition-colors duration-state-change ease-state-change shadow-md">
+              <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Conheça Nossos Produtos</span>
+            </a>
+
+            <a href="#sobre" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded border border-champagne-gold/50 text-warm-cream hover:bg-dark-wine hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Nossa História</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. BRAND PRESENTATION -->
+    <section id="sobre" class="bg-warm-cream py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
+        <div class="md:col-span-6 relative">
+          <div class="rounded-lg overflow-hidden shadow-xl border border-metallic-gold/30">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUQ88qiTsuGIj3VzmJDKq-bO_QA3tb2Zluex9Z25hAK7ZYb7iRbxVFQlGRmlycWLJhYIe9p6pAGinjDYQg9ZHuuLNDFjDxwds8n-8yA6vJNT5moBcEPl4ki0ewfdkzsbFYMe9wAqrs3uc0h_HYeM7wCj4RDIDGchejMwKZWhivPXZiFchtOv851ml3YRzwwIh3_5f-FLE2yTnnwrFs4SI0GvyXygNxHnPjzqoo5c6KUfMNJ5Noap0vc5M" alt="Família reunida à mesa compartilhando pão de alho Alho Pan" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="9ae9f01f3adcd946===../../images/brand_story_table.jpg">
+          </div>
+        </div>
+
+        <div class="md:col-span-6 flex flex-col gap-6">
+          <span class="font-label text-label-md uppercase tracking-widest text-light-tertiary" data-design-text-token="label-md">Nossa Essência</span>
+          <h2 class="font-headline text-headline-lg text-deep-burgundy text-balance" data-design-text-token="headline-lg">
+            Receita de família, padrão de excelência.
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Na Alho Pan, cada fornada nasce do respeito pela gastronomia tradicional. Combinamos o equilíbrio perfeito de alho, cremosidade e ingredientes selecionados para entregar um produto que honra o paladar brasileiro.
+          </p>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Com produção sediada em Porto Alegre e presença consolidada no Rio Grande do Sul, levamos praticidade e sabor autêntico para supermercados, açougues e mesas em todo o estado.
+          </p>
+          <div class="pt-2">
+            <a href="#presenca" class="inline-flex items-center gap-2 font-label text-label-lg uppercase tracking-wider text-deep-burgundy hover:text-rich-red transition-colors duration-state-change" data-design-text-token="label-lg">
+              <span>Onde nos encontrar</span>
+              <span class="material-symbols-outlined text-light-tertiary" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. FEATURED PRODUCTS -->
+    <section class="bg-dark-wine py-16 md:py-24 border-y border-metallic-gold/25">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-metallic-gold/25 pb-8">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Portfólio Alho Pan</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-white text-balance" data-design-text-token="display-md">Nossos Produtos</h2>
+          </div>
+          <!-- COMPONENT: button-primary-gold -->
+          <a href="../products-desktop/ProductsDesktop.html" data-component-id="button-primary-gold" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-metallic-gold text-dark-wine hover:bg-champagne-gold transition-colors duration-state-change ease-state-change self-start md:self-auto">
+            <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Ver Catálogo Completo</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-action-dark" data-component-type="card" data-component-variant="action" class="bg-brand-dark rounded-md overflow-hidden border border-metallic-gold/30 shadow-lg flex flex-col justify-between h-full group">
+            <div class="aspect-[4/3] overflow-hidden bg-gradient-to-br from-warm-cream to-champagne-gold/35 p-6 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCa6tzmZqui1uZ7DLVGXfQkai7urJ-ZR5Rp3Awyuiz787KCg7VwwZPcoe8CC9DvOhNZp6R6hJRr8y_JDAlJXXFmA96HC_kRLnmLL1CliMR2ChuXjlTAErvCD-WNAaz27hc3Yg1BgXWJYfUadA9iYFVMrpPfk3d7w48z_HxBFxbGl-d60xWJurezOowaHznNm1tY-NXfH4HRwpCT5dopS75hg1YKGLmXCdMCe84WJ3Fn8Wa-Fw" alt="Embalagem Pão de Alho Tradicional com Queijo Alho Pan 400g" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="db6a2184561f24e3===../../images/carrossel_1.png">
+            </div>
+            <div class="p-8 flex flex-col gap-4 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Linha Pão de Alho · 400g</span>
+                <h3 class="font-headline text-headline-md text-white" data-design-text-token="headline-md">Pão de Alho Tradicional</h3>
+                <p class="font-body text-body-md text-warm-cream/85 text-pretty" data-design-text-token="body-md">O clássico irresistível com queijo: cremosidade extrema com 100% de alho natural.</p>
+              </div>
+              <footer class="pt-4 border-t border-metallic-gold/20">
+                <a href="../products-desktop/ProductsDesktop.html" class="inline-flex items-center gap-2 font-label text-label-lg uppercase tracking-wider text-champagne-gold hover:text-white transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span>Saiba mais</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action-dark" data-component-type="card" data-component-variant="action" class="bg-brand-dark rounded-md overflow-hidden border border-metallic-gold/30 shadow-lg flex flex-col justify-between h-full group">
+            <div class="aspect-[4/3] overflow-hidden bg-gradient-to-br from-warm-cream to-champagne-gold/35 p-6 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDM45k0oywACCcwJl04gV4E3Yn8QI2ZXlQa4bnyUMxTMZ8eilb7ZTNeXz1AVx3fJo6cU8bk_2utOyqxEORuZ6ugdFsz4GL0IU56Ik9mgOq5CkQ8BYwev-RlmytHF7oQl8j1KGVzdLo6S1H0CBvkeqgfSp-JEMg68lJiPrawnt_AnSHaXlYgiEWKEFfzu0Lb2fBuAZPbh8irj_14tf_oQCJluhq8bBfNgwG41s1fgWJVol7pH5A" alt="Embalagem Pão de Alho Bacon Alho Pan 400g" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="afaf3d58cef79e37===../../images/carrossel_3.png">
+            </div>
+            <div class="p-8 flex flex-col gap-4 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Linha Pão de Alho · 400g</span>
+                <h3 class="font-headline text-headline-md text-white" data-design-text-token="headline-md">Pão de Alho Bacon</h3>
+                <p class="font-body text-body-md text-warm-cream/85 text-pretty" data-design-text-token="body-md">O encontro perfeito entre o creme de alho natural e pedaços de bacon de verdade.</p>
+              </div>
+              <footer class="pt-4 border-t border-metallic-gold/20">
+                <a href="../products-desktop/ProductsDesktop.html" class="inline-flex items-center gap-2 font-label text-label-lg uppercase tracking-wider text-champagne-gold hover:text-white transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span>Saiba mais</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action-dark" data-component-type="card" data-component-variant="action" class="bg-brand-dark rounded-md overflow-hidden border border-metallic-gold/30 shadow-lg flex flex-col justify-between h-full group">
+            <div class="aspect-[4/3] overflow-hidden bg-gradient-to-br from-warm-cream to-champagne-gold/35 p-6 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIR1BEGIr2KdO-QDf2q_0fFskn48mdDJQpqQEqEttsxEz1GFy6FHZIjDQLSFU9RV-5xQRIAKDbRQXZN6hv-BCN5-5KldkKMWo_SzHlHLzPugcBSFkAOcKw4dFNGkF70cyNAsA6ViEFFpm7AmvXAdLQEo7EHCI7TI5Hgu3Pnv9geUkIg_uKMLQCA6RM9j7rvhd04iO5B4LeCSm2fAsp0Cr2ln2izozkw90uhkToJah3zozEEHQ" alt="Embalagem Pão de Alho Picante Alho Pan 400g" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="b940899d99ccf961===../../images/carrossel_2.png">
+            </div>
+            <div class="p-8 flex flex-col gap-4 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Linha Pão de Alho · 400g</span>
+                <h3 class="font-headline text-headline-md text-white" data-design-text-token="headline-md">Pão de Alho Picante</h3>
+                <p class="font-body text-body-md text-warm-cream/85 text-pretty" data-design-text-token="body-md">Para quem busca intensidade e um toque de pimenta na medida certa.</p>
+              </div>
+              <footer class="pt-4 border-t border-metallic-gold/20">
+                <a href="../products-desktop/ProductsDesktop.html" class="inline-flex items-center gap-2 font-label text-label-lg uppercase tracking-wider text-champagne-gold hover:text-white transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span>Saiba mais</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action-dark" data-component-type="card" data-component-variant="action" class="bg-brand-dark rounded-md overflow-hidden border border-metallic-gold/30 shadow-lg flex flex-col justify-between h-full group">
+            <div class="aspect-[4/3] overflow-hidden bg-gradient-to-br from-warm-cream to-champagne-gold/35 p-4 grid grid-cols-2 gap-3 items-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDkbdj8NJO4x_Q66X3ADhaSGn4yr09UQSIncqFL1jUuFoO-ygHmm8SLjetLdw1d5B5BebMSUrjudyewcU-4Koo2qD0jMb9lgwTT8UoX_1kHMiSV1YrqsdkGdd5LJqd0Po6rWvZPwLZgZXPtTsSUwNDBOEtGq4fCkTv65QE6nt15heKyzN9ClC5jVzO8CX9KdX1TEI6x6rkJeb6hee9Sfy-2Ex9yAT7pHQIq2wjsw0_qJ54H_g" alt="Embalagem Massa Pré-Assada para Pizza 150g Alho Pan" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="5f830ce7daa48a0c===../../images/carrossel_4.png">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCysYHqViDEPWaMYdKlfzEDsQWyqVHbhcvPxevUdzX1-MCNKOQRiJ9pu5MlUkbVNCcW1aiDi8QGlNKFZTFA-Guh1dgV2A-UAGwPofLmsDn_WWwDVBEp0lO6X8zFFbs10gZY8Zseat4RiS93hkpRNGSBlCbVR88X2Qzjo_CKZxg_InOCzBVGeLFRz-FfyD0O5vDySxPPW6w0qbXeQbzVqMX27WWe9ldkGh3ElZgZBos92ss5nw" alt="Embalagem Massa Pré-Assada para Pizza 250g Alho Pan" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="8db6a63bd766b7ce===../../images/carrossel_5.png">
+            </div>
+            <div class="p-8 flex flex-col gap-4 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Linha Massas Pré-Assadas</span>
+                <h3 class="font-headline text-headline-md text-white" data-design-text-token="headline-md">Massas de Pizza 150g e 250g</h3>
+                <p class="font-body text-body-md text-warm-cream/85 text-pretty" data-design-text-token="body-md">Crocância artesanal nos tamanhos individual (150g) e médio padrão (250g), prontas para o seu melhor recheio.</p>
+              </div>
+              <footer class="pt-4 border-t border-metallic-gold/20">
+                <a href="../products-desktop/ProductsDesktop.html" class="inline-flex items-center gap-2 font-label text-label-lg uppercase tracking-wider text-champagne-gold hover:text-white transition-colors duration-state-change" data-design-text-token="label-lg">
+                  <span>Saiba mais</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. BRAND DIFFERENTIATORS & RS PRESENCE -->
+    <section id="presenca" class="bg-light-surface py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start">
+        <div class="md:col-span-5 flex flex-col gap-5">
+          <span class="font-label text-label-md uppercase tracking-widest text-light-tertiary" data-design-text-token="label-md">Onde Encontrar</span>
+          <h2 class="font-headline text-headline-lg text-deep-burgundy text-balance" data-design-text-token="headline-lg">
+            Nossa presença no Rio Grande do Sul
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            A Alho Pan está presente em 12 cidades do Rio Grande do Sul, levando qualidade e sabor tradicional para estabelecimentos parceiros em todo o estado.
+          </p>
+          <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex items-center gap-3 text-deep-burgundy">
+              <span class="material-symbols-outlined text-light-tertiary" aria-hidden="true">location_on</span>
+              <span class="font-body text-body-md" data-design-text-token="body-md">Av. Manoel Elias, 420 — Porto Alegre/RS</span>
+            </div>
+            <div class="flex items-center gap-3 text-deep-burgundy">
+              <span class="material-symbols-outlined text-light-tertiary" aria-hidden="true">call</span>
+              <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">51 3557-5376 · 51 99653-2865</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-6 border border-light-outline-variant shadow-sm flex flex-col gap-3 h-full">
+            <h3 class="font-title text-title-md text-deep-burgundy" data-design-text-token="title-md">Região Metropolitana</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Porto Alegre, Gravataí, São Leopoldo, Sapucaia do Sul e Eldorado do Sul.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-6 border border-light-outline-variant shadow-sm flex flex-col gap-3 h-full">
+            <h3 class="font-title text-title-md text-deep-burgundy" data-design-text-token="title-md">Serra Gaúcha</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Nova Prata, Encantado e Lajeado.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-6 border border-light-outline-variant shadow-sm flex flex-col gap-3 h-full">
+            <h3 class="font-title text-title-md text-deep-burgundy" data-design-text-token="title-md">Região Central</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Santa Maria e Candelária.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-6 border border-light-outline-variant shadow-sm flex flex-col gap-3 h-full">
+            <h3 class="font-title text-title-md text-deep-burgundy" data-design-text-token="title-md">Outras Regiões</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Camaquã e Planalto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. EMOTIONAL BRAND SECTION -->
+    <section class="relative min-h-[460px] md:min-h-[520px] flex items-center bg-brand-dark overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrPa3gkIw0F-UoEi2-P0IuwwBmVBsU9Rw9e7_-QS73SfZmKcS-BlW4tGGHVpYzoXNEd-NmYDZVSl1eHpGfGAuQKm4eWJah_FUpCB8AuHGQikNJfY4jubLNatgk31gDRaWBqDHKQHgjJQuqg8NHGLQlcmIcrsbIv3kfu5OuSy-Dvuufeo1bVEgni4sjeglHD763-DTxUOfYHmw2X2DK51TL4uscB1CamIs18CHlR7EAGUNMY1A1HJs7VUWXYBI" alt="Amigos e família compartilhando momentos especiais ao redor da churrasqueira" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="ba1220d7ed3847e1===../../images/emotional_churrasco.jpg">
+      <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-dark-wine/75 to-brand-dark/50"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-page-margin py-20 md:py-24 text-center flex flex-col items-center gap-6">
+        <p class="font-script text-script-lg-mobile md:text-script-lg text-champagne-gold" data-design-text-token="script-lg">Momentos especiais</p>
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-white text-balance" data-design-text-token="display-md">
+          começam com bons sabores.
+        </h2>
+        <p class="font-body text-body-lg text-warm-cream/90 max-w-2xl text-pretty" data-design-text-token="body-lg">
+          Do calor da brasa ao encontro de domingo, cada receita da Alho Pan foi criada para celebrar a alegria de estar junto.
+        </p>
+      </div>
+    </section>
+
+    <!-- G. FINAL CALL TO ACTION -->
+    <section class="bg-warm-cream py-16 md:py-20 border-t border-metallic-gold/30">
+      <div class="max-w-5xl mx-auto px-page-margin text-center flex flex-col items-center gap-6">
+        <span class="font-label text-label-md uppercase tracking-widest text-light-tertiary" data-design-text-token="label-md">Experiência Completa</span>
+        <h2 class="font-headline text-headline-lg text-deep-burgundy text-balance" data-design-text-token="headline-lg">
+          Leve o sabor Alho Pan para sua mesa ou estabelecimento
+        </h2>
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <!-- COMPONENT: button-primary -->
+          <a href="../products-desktop/ProductsDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded bg-deep-burgundy text-white hover:bg-rich-red transition-colors duration-state-change ease-state-change shadow-md">
+            <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Explorar Produtos</span>
+          </a>
+          <!-- COMPONENT: button-secondary -->
+          <a href="../careers-desktop/CareersDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded border border-deep-burgundy text-deep-burgundy hover:bg-deep-burgundy hover:text-white transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Trabalhe Conosco</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- H. FOOTER (Shared Shell) -->
+  <footer class="bg-brand-dark text-warm-cream border-t border-metallic-gold/30">
+    <div class="max-w-7xl mx-auto px-page-margin py-16 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-4 flex flex-col gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfvKhJmgMEKrfrvXxIp9ak-GWOnBTBsQgN_uNG0cIfvOwyHY52kDVT7-7wtHlQtD6gryuQXLz2-TcmtHLpzlcBpV8JTEMgfunomDP40dHgDU5yfSJWIxTregHsS2YVhvWFlntY0ee3g-euwbOXdB8mA3aMUUCoDIU9BLz5SE0dW5pn056xUG4x-xOGlfABE4mtKkVF25I7EGQg99ek8tSG5N1ptQISRDwFaDdsTUei7JX02y5sIvXxzw" alt="Logo Alho Pan" class="h-16 w-auto object-contain self-start" data-stitch-original-src="3f0282bc05a75332===../../uploads/emblema-vintage-alho-pan-em-dourado-98b7ea.png">
+        <p class="font-script text-script-md text-champagne-gold" data-design-text-token="script-md">O sabor que reúne a família.</p>
+        <p class="font-body text-body-md text-warm-cream/75" data-design-text-token="body-md">Av. Manoel Elias, 420 — Porto Alegre/RS</p>
+      </div>
+
+      <div class="md:col-span-2 flex flex-col gap-3">
+        <h3 class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Navegação</h3>
+        <ul class="flex flex-col gap-2.5">
+          <li><a href="../home-desktop/HomeDesktop.html" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Home</a></li>
+          <li><a href="../products-desktop/ProductsDesktop.html" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Produtos</a></li>
+          <li><a href="#sobre" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Sobre</a></li>
+          <li><a href="../careers-desktop/CareersDesktop.html" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Trabalhe Conosco</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-3">
+        <h3 class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Contato &amp; Redes</h3>
+        <ul class="flex flex-col gap-2.5">
+          <li class="font-body text-body-md text-warm-cream/85 tabular-nums" data-design-text-token="body-md">51 3557-5376</li>
+          <li class="font-body text-body-md text-warm-cream/85 tabular-nums" data-design-text-token="body-md">51 99653-2865</li>
+          <li><a href="mailto:contato@alhopan.com" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">contato@alhopan.com</a></li>
+          <li class="font-body text-body-md text-champagne-gold" data-design-text-token="body-md">@alhopanbr</li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-3">
+        <h3 class="font-label text-label-md uppercase tracking-widest text-champagne-gold" data-design-text-token="label-md">Materiais</h3>
+        <ul class="flex flex-col gap-2.5">
+          <li><a href="../products-desktop/ProductsDesktop.html" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Catálogo de Produtos</a></li>
+          <li><a href="../products-desktop/ProductsDesktop.html" class="font-body text-body-md text-warm-cream/85 hover:text-champagne-gold transition-colors" data-design-text-token="body-md">Apresentação de Vendas</a></li>
+        </ul>
+        <div class="pt-3 flex flex-wrap items-center gap-2">
+          <span class="font-label text-label-md text-warm-cream/70" data-design-text-token="label-md">Idioma:</span>
+          <span class="font-label text-label-md text-champagne-gold" data-design-text-token="label-md">Português</span>
+          <span class="text-metallic-gold/50">/</span>
+          <span class="font-label text-label-md text-warm-cream/70" data-design-text-token="label-md">Español</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-metallic-gold/20 py-6">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-center justify-between gap-2">
+        <p class="font-body text-body-md text-warm-cream/70" data-design-text-token="body-md">© 2026 Alho Pan. Todos os direitos reservados.</p>
+        <p class="font-label text-label-md text-champagne-gold/80" data-design-text-token="label-md">Porto Alegre · Rio Grande do Sul</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
